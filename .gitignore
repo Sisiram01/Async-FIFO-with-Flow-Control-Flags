@@ -1,0 +1,8 @@
+build/
+*.jou
+*.log
+*.str
+.Xil/
+*.vvp
+*.vcd
+.DS_Store
